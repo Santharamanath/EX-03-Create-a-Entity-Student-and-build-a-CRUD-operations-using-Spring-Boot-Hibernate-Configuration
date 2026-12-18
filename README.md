@@ -235,8 +235,3 @@ public class DemoApplication {
 
 ### RESULT 
 Thus, the Spring Boot application was successfully developed to perform CRUD (Create, Read, Update, Delete) operations on the Student entity using Spring Data JPA (Hibernate).
-
-
-
-
-
